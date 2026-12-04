@@ -1,16 +1,16 @@
 {
-  "2026-12-03 16:00": {
+  "2026-12-04 09:00": {
     "intl_spot": {
       "name": "国际黄金现货",
-      "intl_price": 3652.67,
+      "intl_price": 3729.55,
       "intl_unit": "美元/盎司",
-      "cny_price": 782.6015,
-      "update_time": "2026-12-03 15:03:50",
-      "prev_close": 3660.83
+      "cny_price": 799.9272,
+      "update_time": "2026-12-03 20:00:00",
+      "prev_close": 3733.56
     },
     "au9999": {
       "name": "AU9999",
-      "price": 787.23,
+      "price": 803.2,
       "prev_close": null,
       "change": null,
       "change_rate": null
@@ -18,80 +18,80 @@
     "boshi_etf": {
       "name": "博时黄金ETF",
       "code": "159937",
-      "price": 7.481,
-      "prev_close": 7.331,
-      "change": 0.14999999999999947,
-      "change_rate": 2.0461055790478717
+      "price": 7.577,
+      "prev_close": 7.481,
+      "change": 0.09600000000000009,
+      "change_rate": 1.2832509022857919
     },
     "gold_funds": {
       "002610": {
         "name": "博时黄金",
         "code": "002610",
         "etf_name": "博时黄金ETF",
-        "etf_price": 7.481,
-        "gold_price": 748.1,
-        "prev_etf_price": 7.331,
-        "prev_gold_price": 733.1,
-        "change": 0.14999999999999947,
-        "change_rate": 2.0461055790478717
+        "etf_price": 7.577,
+        "gold_price": 757.7,
+        "prev_etf_price": 7.481,
+        "prev_gold_price": 748.1,
+        "change": 0.09600000000000009,
+        "change_rate": 1.2832509022857919
       },
       "000216": {
         "name": "华安黄金",
         "code": "000216",
         "etf_name": "华安黄金ETF",
-        "etf_price": 7.499,
-        "gold_price": 749.9,
-        "prev_etf_price": 7.348,
-        "prev_gold_price": 734.8,
-        "change": 0.1509999999999998,
-        "change_rate": 2.0549809471965133
+        "etf_price": 7.595,
+        "gold_price": 759.5,
+        "prev_etf_price": 7.499,
+        "prev_gold_price": 749.9,
+        "change": 0.09600000000000009,
+        "change_rate": 1.280170689425258
       },
       "002963": {
         "name": "易方达黄金",
         "code": "002963",
         "etf_name": "易方达黄金ETF",
-        "etf_price": 7.834,
-        "gold_price": 783.4,
-        "prev_etf_price": 7.676,
-        "prev_gold_price": 767.6,
-        "change": 0.15799999999999947,
-        "change_rate": 2.058363731109946
+        "etf_price": 7.936,
+        "gold_price": 793.6,
+        "prev_etf_price": 7.834,
+        "prev_gold_price": 783.4,
+        "change": 0.10200000000000031,
+        "change_rate": 1.3020168496298228
       },
       "000218": {
         "name": "国泰黄金",
         "code": "000218",
         "etf_name": "国泰黄金ETF",
-        "etf_price": 7.874,
-        "gold_price": 787.4,
-        "prev_etf_price": 7.7,
-        "prev_gold_price": 770.0,
-        "change": 0.1739999999999995,
-        "change_rate": 2.2597402597402527
+        "etf_price": 7.963,
+        "gold_price": 796.3,
+        "prev_etf_price": 7.874,
+        "prev_gold_price": 787.4,
+        "change": 0.08900000000000041,
+        "change_rate": 1.1303022606045265
       },
       "000929": {
         "name": "博时黄金D",
         "code": "000929",
         "etf_name": "博时黄金ETF",
-        "etf_price": 7.481,
-        "gold_price": 748.1,
-        "prev_etf_price": 7.331,
-        "prev_gold_price": 733.1,
-        "change": 0.14999999999999947,
-        "change_rate": 2.0461055790478717
+        "etf_price": 7.577,
+        "gold_price": 757.7,
+        "prev_etf_price": 7.481,
+        "prev_gold_price": 748.1,
+        "change": 0.09600000000000009,
+        "change_rate": 1.2832509022857919
       }
     },
     "brands": {
       "菜百首饰": 1088.0,
-      "周六福": 1072.0,
-      "老庙黄金": 1072.0,
-      "老凤祥": 1075.0,
-      "中国黄金": 1069.0,
-      "潮宏基": 1077.0,
-      "金至尊": 1077.0,
-      "谢瑞麟": 1077.0,
-      "六福珠宝": 1075.0,
-      "周生生": 1076.0,
-      "周大福": 1077.0
+      "周六福": 1090.0,
+      "老庙黄金": 1087.0,
+      "老凤祥": 1093.0,
+      "中国黄金": 1088.0,
+      "潮宏基": 1095.0,
+      "金至尊": 1095.0,
+      "谢瑞麟": 1095.0,
+      "六福珠宝": 1093.0,
+      "周生生": 1093.0,
+      "周大福": 1095.0
     }
   }
 }
