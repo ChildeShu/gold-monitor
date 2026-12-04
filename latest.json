@@ -1,12 +1,12 @@
 {
-  "2026-12-04 11:00": {
+  "2026-12-04 12:00": {
     "intl_spot": {
       "name": "国际黄金现货",
-      "intl_price": 3689.38,
+      "intl_price": 3690.51,
       "intl_unit": "美元/盎司",
-      "cny_price": 791.953,
+      "cny_price": 789.1944,
       "update_time": "2026-12-04 10:17:10",
-      "prev_close": 3733.56
+      "prev_close": null
     },
     "au9999": {
       "name": "AU9999",
