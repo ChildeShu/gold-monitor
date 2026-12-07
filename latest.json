@@ -1,97 +1,92 @@
 {
-  "2026-12-04 23:00": {
+  "2026-12-07 17:00": {
     "intl_spot": {
       "name": "国际黄金现货",
-      "intl_price": 3731.52,
+      "intl_price": 3789.98,
       "intl_unit": "美元/盎司",
-      "cny_price": 798.7602,
-      "update_time": "2026-12-04 20:00:00",
-      "prev_close": 3733.56
+      "cny_price": 813.0599,
+      "update_time": "2026-12-07 15:08:50",
+      "prev_close": 3795.15
     },
     "au9999": {
       "name": "AU9999",
-      "price": 818.86,
-      "prev_close": null,
-      "change": null,
-      "change_rate": null
+      "price": 807.83,
+      "prev_close": 782.49,
+      "change": 25.34,
+      "change_rate": 3.24
     },
     "boshi_etf": {
       "name": "博时黄金ETF",
       "code": "159937",
-      "price": 7.41,
-      "prev_close": 7.481,
-      "change": -0.07099999999999973,
-      "change_rate": -0.949070979815529
+      "price": 7.643,
+      "prev_close": 7.41,
+      "change": 0.23299999999999965,
+      "change_rate": 3.144399460188929
     },
     "gold_funds": {
       "002610": {
         "name": "博时黄金",
         "code": "002610",
         "etf_name": "博时黄金ETF",
-        "etf_price": 7.41,
-        "gold_price": 741.0,
-        "prev_etf_price": 7.481,
-        "prev_gold_price": 748.1,
-        "change": -0.07099999999999973,
-        "change_rate": -0.949070979815529
+        "etf_price": 7.643,
+        "gold_price": 764.3,
+        "prev_etf_price": 7.41,
+        "prev_gold_price": 741.0,
+        "change": 0.23299999999999965,
+        "change_rate": 3.144399460188929
       },
       "000216": {
         "name": "华安黄金",
         "code": "000216",
         "etf_name": "华安黄金ETF",
-        "etf_price": 7.428,
-        "gold_price": 742.8,
-        "prev_etf_price": 7.499,
-        "prev_gold_price": 749.9,
-        "change": -0.07099999999999973,
-        "change_rate": -0.9467929057207592
+        "etf_price": 7.663,
+        "gold_price": 766.3,
+        "prev_etf_price": 7.428,
+        "prev_gold_price": 742.8,
+        "change": 0.23500000000000032,
+        "change_rate": 3.163704900376956
       },
       "002963": {
         "name": "易方达黄金",
         "code": "002963",
         "etf_name": "易方达黄金ETF",
-        "etf_price": 7.758,
-        "gold_price": 775.8,
-        "prev_etf_price": 7.834,
-        "prev_gold_price": 783.4,
-        "change": -0.07599999999999962,
-        "change_rate": -0.9701302016849582
+        "etf_price": 8.003,
+        "gold_price": 800.3,
+        "prev_etf_price": 7.758,
+        "prev_gold_price": 775.8,
+        "change": 0.2450000000000001,
+        "change_rate": 3.158030420211396
       },
       "000218": {
         "name": "国泰黄金",
         "code": "000218",
         "etf_name": "国泰黄金ETF",
-        "etf_price": 7.789,
-        "gold_price": 778.9,
-        "prev_etf_price": 7.874,
-        "prev_gold_price": 787.4,
-        "change": -0.08499999999999996,
-        "change_rate": -1.0795021590043177
+        "etf_price": 8.031,
+        "gold_price": 803.1,
+        "prev_etf_price": 7.789,
+        "prev_gold_price": 778.9,
+        "change": 0.24200000000000088,
+        "change_rate": 3.106945692643483
       },
       "000929": {
         "name": "博时黄金D",
         "code": "000929",
         "etf_name": "博时黄金ETF",
-        "etf_price": 7.41,
-        "gold_price": 741.0,
-        "prev_etf_price": 7.481,
-        "prev_gold_price": 748.1,
-        "change": -0.07099999999999973,
-        "change_rate": -0.949070979815529
+        "etf_price": 7.643,
+        "gold_price": 764.3,
+        "prev_etf_price": 7.41,
+        "prev_gold_price": 741.0,
+        "change": 0.23299999999999965,
+        "change_rate": 3.144399460188929
       }
     },
     "brands": {
-      "菜百首饰": 1108.0,
-      "周六福": 1118.0,
-      "老庙黄金": 1121.0,
-      "老凤祥": 1122.0,
-      "中国黄金": 1115.0,
-      "潮宏基": 1123.0,
-      "金至尊": 1123.0,
-      "谢瑞麟": 1123.0,
-      "六福珠宝": 1121.0,
-      "周生生": 1123.0,
-      "周大福": 1123.0
+      "周大福": 1131.0,
+      "六福珠宝": 1129.0,
+      "菜百首饰": 1128.0,
+      "老凤祥": 1132.0,
+      "金至尊": 1129.0,
+      "老庙黄金": 1098.0
     }
   }
 }
