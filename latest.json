@@ -1,19 +1,19 @@
 {
-  "2026-12-08 19:47": {
+  "2026-12-08 20:00": {
     "intl_spot": {
       "name": "国际黄金现货",
-      "intl_price": 3785.29,
+      "intl_price": 3771.63,
       "intl_unit": "美元/盎司",
-      "cny_price": 810.4652,
+      "cny_price": 811.7864,
       "update_time": "2026-12-08 15:01:20",
       "prev_close": 3781.17
     },
     "au9999": {
       "name": "AU9999",
-      "price": 812.66,
-      "prev_close": 807.83,
-      "change": 4.83,
-      "change_rate": 0.6
+      "price": 809.95,
+      "prev_close": 812.66,
+      "change": -2.71,
+      "change_rate": -0.33
     },
     "boshi_etf": {
       "name": "博时黄金ETF",
