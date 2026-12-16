@@ -2,18 +2,18 @@
   "2026-12-16 21:00": {
     "intl_spot": {
       "name": "国际黄金现货",
-      "intl_price": 3658.03,
+      "intl_price": 3645.28,
       "intl_unit": "美元/盎司",
-      "cny_price": 789.5875,
-      "update_time": "2026-12-16 15:02:10",
-      "prev_close": null
+      "cny_price": 789.6868,
+      "update_time": "2026-12-16 20:00:00",
+      "prev_close": 3703.47
     },
     "au9999": {
       "name": "AU9999",
-      "price": 790.98,
+      "price": 790.0,
       "prev_close": 795.88,
-      "change": -4.9,
-      "change_rate": -0.62
+      "change": -5.88,
+      "change_rate": -0.74
     },
     "boshi_etf": {
       "name": "博时黄金ETF",
@@ -80,6 +80,13 @@
         "change_rate": -0.26497085320615343
       }
     },
-    "brands": null
+    "brands": {
+      "周大福": 1113.0,
+      "六福珠宝": 1111.0,
+      "菜百首饰": 1095.0,
+      "老凤祥": 1115.0,
+      "金至尊": 1111.0,
+      "周生生": 1112.0
+    }
   }
 }
