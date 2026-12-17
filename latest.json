@@ -1,10 +1,10 @@
 {
-  "2026-12-17 14:00": {
+  "2026-12-17 15:05": {
     "intl_spot": {
       "name": "国际黄金现货",
-      "intl_price": 3679.66,
+      "intl_price": 3682.14,
       "intl_unit": "美元/盎司",
-      "cny_price": 793.6112,
+      "cny_price": 794.3275,
       "update_time": "2026-12-17 10:18:00",
       "prev_close": 3658.31
     },
@@ -18,22 +18,22 @@
     "boshi_etf": {
       "name": "博时黄金ETF",
       "code": "159937",
-      "price": 7.541,
+      "price": 7.53,
       "prev_close": 7.528,
-      "change": 0.013000000000000789,
-      "change_rate": 0.1726886291179701
+      "change": 0.002000000000000668,
+      "change_rate": 0.02656748140277189
     },
     "gold_funds": {
       "002610": {
         "name": "博时黄金",
         "code": "002610",
         "etf_name": "博时黄金ETF",
-        "etf_price": 7.541,
-        "gold_price": 754.1,
+        "etf_price": 7.53,
+        "gold_price": 753.0,
         "prev_etf_price": 7.528,
         "prev_gold_price": 752.8,
-        "change": 0.013000000000000789,
-        "change_rate": 0.1726886291179701
+        "change": 0.002000000000000668,
+        "change_rate": 0.02656748140277189
       },
       "000216": {
         "name": "华安黄金",
@@ -61,23 +61,23 @@
         "name": "国泰黄金",
         "code": "000218",
         "etf_name": "国泰黄金ETF",
-        "etf_price": 7.924,
-        "gold_price": 792.4,
+        "etf_price": 7.919,
+        "gold_price": 791.9,
         "prev_etf_price": 7.911,
         "prev_gold_price": 791.1,
-        "change": 0.013000000000000789,
-        "change_rate": 0.1643281506762835
+        "change": 0.008000000000000007,
+        "change_rate": 0.10112501580078381
       },
       "000929": {
         "name": "博时黄金D",
         "code": "000929",
         "etf_name": "博时黄金ETF",
-        "etf_price": 7.541,
-        "gold_price": 754.1,
+        "etf_price": 7.53,
+        "gold_price": 753.0,
         "prev_etf_price": 7.528,
         "prev_gold_price": 752.8,
-        "change": 0.013000000000000789,
-        "change_rate": 0.1726886291179701
+        "change": 0.002000000000000668,
+        "change_rate": 0.02656748140277189
       }
     },
     "brands": {
