@@ -2392,5 +2392,82 @@
       "金至尊": 1114.0,
       "周生生": 1119.0
     }
+  },
+  "2026-12-18 21:15": {
+    "intl_spot": null,
+    "au9999": null,
+    "boshi_etf": {
+      "name": "博时黄金ETF",
+      "code": "159937",
+      "price": 7.505,
+      "prev_close": 7.53,
+      "change": -0.025000000000000355,
+      "change_rate": -0.33200531208499806
+    },
+    "gold_funds": {
+      "002610": {
+        "name": "博时黄金",
+        "code": "002610",
+        "etf_name": "博时黄金ETF",
+        "etf_price": 7.505,
+        "gold_price": 750.5,
+        "prev_etf_price": 7.53,
+        "prev_gold_price": 753.0,
+        "change": -0.025000000000000355,
+        "change_rate": -0.33200531208499806
+      },
+      "000216": {
+        "name": "华安黄金",
+        "code": "000216",
+        "etf_name": "华安黄金ETF",
+        "etf_price": 7.523,
+        "gold_price": 752.3,
+        "prev_etf_price": 7.557,
+        "prev_gold_price": 755.7,
+        "change": -0.034000000000000696,
+        "change_rate": -0.44991398703190016
+      },
+      "002963": {
+        "name": "易方达黄金",
+        "code": "002963",
+        "etf_name": "易方达黄金ETF",
+        "etf_price": 7.86,
+        "gold_price": 786.0,
+        "prev_etf_price": 7.894,
+        "prev_gold_price": 789.4,
+        "change": -0.03399999999999981,
+        "change_rate": -0.43070686597415514
+      },
+      "000218": {
+        "name": "国泰黄金",
+        "code": "000218",
+        "etf_name": "国泰黄金ETF",
+        "etf_price": 7.887,
+        "gold_price": 788.7,
+        "prev_etf_price": 7.919,
+        "prev_gold_price": 791.9,
+        "change": -0.03200000000000003,
+        "change_rate": -0.40409142568506157
+      },
+      "000929": {
+        "name": "博时黄金D",
+        "code": "000929",
+        "etf_name": "博时黄金ETF",
+        "etf_price": 7.505,
+        "gold_price": 750.5,
+        "prev_etf_price": 7.53,
+        "prev_gold_price": 753.0,
+        "change": -0.025000000000000355,
+        "change_rate": -0.33200531208499806
+      }
+    },
+    "brands": {
+      "周大福": 1116.0,
+      "六福珠宝": 1114.0,
+      "菜百首饰": 1095.0,
+      "老凤祥": 1115.0,
+      "金至尊": 1114.0,
+      "周生生": 1119.0
+    }
   }
 }
