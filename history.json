@@ -1,99 +1,4 @@
 {
-  "2026-11-19 16:39": {
-    "intl_spot": {
-      "name": "国际黄金现货",
-      "intl_price": 3736.11,
-      "intl_unit": "美元/盎司",
-      "cny_price": 799.2037,
-      "update_time": "2026-11-19 15:09:40",
-      "prev_close": 3724.91
-    },
-    "au9999": {
-      "name": "AU9999",
-      "price": 838.53,
-      "prev_close": null,
-      "change": null,
-      "change_rate": null
-    },
-    "boshi_etf": {
-      "name": "博时黄金ETF",
-      "code": "159937",
-      "price": 7.591,
-      "prev_close": 7.691,
-      "change": -0.09999999999999964,
-      "change_rate": -1.3002210375763834
-    },
-    "gold_funds": {
-      "002610": {
-        "name": "博时黄金",
-        "code": "002610",
-        "etf_name": "博时黄金ETF",
-        "etf_price": 7.591,
-        "gold_price": 759.1,
-        "prev_etf_price": 7.691,
-        "prev_gold_price": 769.1,
-        "change": -0.09999999999999964,
-        "change_rate": -1.3002210375763834
-      },
-      "000216": {
-        "name": "华安黄金",
-        "code": "000216",
-        "etf_name": "华安黄金ETF",
-        "etf_price": 7.612,
-        "gold_price": 761.2,
-        "prev_etf_price": 7.707,
-        "prev_gold_price": 770.7,
-        "change": -0.09499999999999975,
-        "change_rate": -1.232645646814581
-      },
-      "002963": {
-        "name": "易方达黄金",
-        "code": "002963",
-        "etf_name": "易方达黄金ETF",
-        "etf_price": 7.944,
-        "gold_price": 794.4,
-        "prev_etf_price": 8.055,
-        "prev_gold_price": 805.5,
-        "change": -0.11099999999999977,
-        "change_rate": -1.3780260707634981
-      },
-      "000218": {
-        "name": "国泰黄金",
-        "code": "000218",
-        "etf_name": "国泰黄金ETF",
-        "etf_price": 7.973,
-        "gold_price": 797.3,
-        "prev_etf_price": 8.084,
-        "prev_gold_price": 808.4,
-        "change": -0.11099999999999977,
-        "change_rate": -1.3730826323602148
-      },
-      "000929": {
-        "name": "博时黄金D",
-        "code": "000929",
-        "etf_name": "博时黄金ETF",
-        "etf_price": 7.591,
-        "gold_price": 759.1,
-        "prev_etf_price": 7.691,
-        "prev_gold_price": 769.1,
-        "change": -0.09999999999999964,
-        "change_rate": -1.3002210375763834
-      }
-    },
-    "brands": {
-      "菜百首饰": 1160.0,
-      "周六福": 1146.0,
-      "老庙黄金": 1150.0,
-      "老凤祥": 1150.0,
-      "中国黄金": 1139.0,
-      "潮宏基": 1151.0,
-      "金至尊": 1151.0,
-      "谢瑞麟": 1151.0,
-      "六福珠宝": 1149.0,
-      "周生生": 1149.0,
-      "周大福": 1151.0
-    }
-  },
   "2026-11-20 16:23": {
     "intl_spot": {
       "name": "国际黄金现货",
@@ -2279,6 +2184,96 @@
       "prev_close": 789.58,
       "change": -11.08,
       "change_rate": -1.4
+    },
+    "boshi_etf": {
+      "name": "博时黄金ETF",
+      "code": "159937",
+      "price": 7.366,
+      "prev_close": 7.476,
+      "change": -0.11000000000000032,
+      "change_rate": -1.471375066880689
+    },
+    "gold_funds": {
+      "002610": {
+        "name": "博时黄金",
+        "code": "002610",
+        "etf_name": "博时黄金ETF",
+        "etf_price": 7.366,
+        "gold_price": 736.6,
+        "prev_etf_price": 7.476,
+        "prev_gold_price": 747.6,
+        "change": -0.11000000000000032,
+        "change_rate": -1.471375066880689
+      },
+      "000216": {
+        "name": "华安黄金",
+        "code": "000216",
+        "etf_name": "华安黄金ETF",
+        "etf_price": 7.38,
+        "gold_price": 738.0,
+        "prev_etf_price": 7.493,
+        "prev_gold_price": 749.3,
+        "change": -0.11300000000000043,
+        "change_rate": -1.5080742025890888
+      },
+      "002963": {
+        "name": "易方达黄金",
+        "code": "002963",
+        "etf_name": "易方达黄金ETF",
+        "etf_price": 7.711,
+        "gold_price": 771.1,
+        "prev_etf_price": 7.829,
+        "prev_gold_price": 782.9,
+        "change": -0.11799999999999944,
+        "change_rate": -1.5072167582066605
+      },
+      "000218": {
+        "name": "国泰黄金",
+        "code": "000218",
+        "etf_name": "国泰黄金ETF",
+        "etf_price": 7.738,
+        "gold_price": 773.8,
+        "prev_etf_price": 7.856,
+        "prev_gold_price": 785.6,
+        "change": -0.11799999999999944,
+        "change_rate": -1.5020366598777932
+      },
+      "000929": {
+        "name": "博时黄金D",
+        "code": "000929",
+        "etf_name": "博时黄金ETF",
+        "etf_price": 7.366,
+        "gold_price": 736.6,
+        "prev_etf_price": 7.476,
+        "prev_gold_price": 747.6,
+        "change": -0.11000000000000032,
+        "change_rate": -1.471375066880689
+      }
+    },
+    "brands": {
+      "周大福": 1095.0,
+      "六福珠宝": 1093.0,
+      "菜百首饰": 1090.0,
+      "老凤祥": 1090.0,
+      "金至尊": 1093.0,
+      "周生生": 1093.0
+    }
+  },
+  "2026-12-22 23:15": {
+    "intl_spot": {
+      "name": "国际黄金现货",
+      "intl_price": 3608.9,
+      "intl_unit": "美元/盎司",
+      "cny_price": 778.5655,
+      "update_time": "2026-12-22 20:00:00",
+      "prev_close": 3618.86
+    },
+    "au9999": {
+      "name": "AU9999",
+      "price": 776.21,
+      "prev_close": 778.27,
+      "change": -2.06,
+      "change_rate": -0.26
     },
     "boshi_etf": {
       "name": "博时黄金ETF",
